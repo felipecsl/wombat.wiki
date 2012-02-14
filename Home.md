@@ -70,6 +70,35 @@ puts GithubCrawler.new.crawl
 
 In the ``GithubCrawler`` we grouped together all the selectors for benefits information using a block. The block should receive a parameter that can be used to specify all the properties in that group, through ``b.team_mgmt`` and ``b.code_review``, for example. The same rules from top level properties apply here.
 
+You can even nest several levels deep!
+
+```ruby
+class GithubCrawler
+  include Wombat::Crawler
+  base_url "http://www.github.com"
+  list_page "/"
+
+  benefits do |b|
+    b.team_mgmt "css=.column.leftmost h3"
+    b.links do |l|
+      l.team_mgmt "xpath=//div[@class='column leftmost']//a/@href"
+    end
+  end
+end
+
+puts GithubCrawler.new.crawl
+# outputs => 
+
+{
+  "benefits"=>{
+    "team_mgmt"=>"Team management", 
+    links"=>{
+      "team_mgmt"=>"/features/projects/collaboration"
+    }
+  }
+}
+```
+
 ## Callbacks
 
 Unfortunately, real world web pages are not clean and lean asking to be crawled by a 6 year old kid. What we see instead is that we usually have to clean up and/or transform the data we retrieve before using it. This is where callbacks come for the rescue. Callbacks are specified using a block, similar to Nested properties. The key difference is that callbacks take the selector parameter as well, whereas nested properties take no arguments other than the block itself. Let's see the example below, again with our GitHub crawler:
