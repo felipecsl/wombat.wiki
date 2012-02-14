@@ -2,6 +2,8 @@
 
 ![Wombat](http://www.kidcyber.com.au/IMAGES/wobatcomm-R.jpg)
 
+## Getting Started
+
 Wombat is a simple ruby DSL to crawl webpages on top of the cool [Mechanize](http://mechanize.rubyforge.org/) and [Nokogiri](http://nokogiri.org/) gems. It is aimed to be a more high level abstraction if you dont want to dig into the specifics of getting the page and parsing it into your own data structure, which can be a decent amount of work, depending on what you need.
 
 With Wombat, you can specify a class that includes the module ``Wombat::Crawler`` and tells which information to retrieve and where.
@@ -32,4 +34,42 @@ my_cool_crawler.crawl
 
 This will request and parse the page according to the filters you specified and return a hash with that same structure. We'll get into that detail later. Another important detail is that selectors can be specified as CSS or XPath. As you probably already realized, CSS selectors should start with ``css=`` and XPath with ``xpath=``.
 
-# [Api Documentation](http://rubydoc.info/gems/wombat/0.2.0/frames)
+## Nesting
+
+You can nest properties that look better together:
+
+```ruby
+class GithubCrawler
+  include Wombat::Crawler
+  base_url "http://www.github.com"
+  list_page "/"
+
+  headline "xpath=//h1"
+
+  benefits do |b|
+    b.team_mgmt "css=.column.leftmost h3"
+    b.code_review "css=.column.leftmid h3"
+    b.hosting "css=.column.rightmid h3"
+    b.collaboration "css=.column.rightmost h3"
+  end
+end
+
+puts GithubCrawler.new.crawl
+# outputs => 
+
+{
+  "headline"=>"1,338,564 people hosting over 4,066,093 git repositories", 
+  "benefits"=>{
+    "team_mgmt"=>"Team management", 
+    "code_review"=>"Code review", 
+    "hosting"=>"Reliable code hosting", 
+    "collaboration"=>"Open source collaboration"
+  }
+}
+```
+
+In the ``GithubCrawler`` we grouped together all the selectors for benefits information using a block. The block should receive a parameter that can be used to specify all the properties in that group, through ``b.team_mgmt`` and ``b.code_review``, for example. The same rules from top level properties apply here.
+
+# Additional resources
+ * [API Documentation](http://rubydoc.info/gems/wombat/0.2.0/frames)
+ * [Nokogiri documentation](https://github.com/tenderlove/nokogiri/wiki/)
