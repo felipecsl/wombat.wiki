@@ -149,6 +149,8 @@ puts GithubCrawler.new.crawl
 }
 ```
 
+As you can see, **strong** elements are preserved in the resulting hash, since the property is marked as ``:html``
+
 ## Lists properties (Will be implemented on version 0.3.0)
 
 
