@@ -1,3 +1,5 @@
+# Wombat
+
 ![Wombat](http://www.kidcyber.com.au/IMAGES/wobatcomm-R.jpg)
 
 Wombat is a simple ruby DSL to crawl webpages on top of the cool [Mechanize](http://mechanize.rubyforge.org/) and [Nokogiri](http://nokogiri.org/) gems. It is aimed to be a more high level abstraction if you dont want to dig into the specifics of getting the page and parsing it into your own data structure, which can be a decent amount of work, depending on what you need.
