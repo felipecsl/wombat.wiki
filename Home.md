@@ -92,7 +92,7 @@ puts GithubCrawler.new.crawl
 {
   "benefits"=>{
     "team_mgmt"=>"Team management", 
-    links"=>{
+    "links"=>{
       "team_mgmt"=>"/features/projects/collaboration"
     }
   }
