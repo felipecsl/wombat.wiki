@@ -154,7 +154,7 @@ As you can see, **&lt;strong&gt;** elements are preserved in the resulting hash,
 ## Lists properties (Will be implemented on version 0.3.0)
 
 
-## Namespaces (Will be implemented on version 0.3.0)
+## Namespaces (Draft, will be implemented on version 0.3.0)
 
 You can also specify a namespace that will be used to query the document along with the selector. This can be useful to parse XML files, for example. The syntax is:
 
@@ -165,8 +165,8 @@ class LastFmCrawler
   list_page "/2.0/?method=geo.getevents&location=San%20Francisco&api_key=<YOUR_LASTFM_API_KEY>"
 
   for_each 'xpath=//event' do
-    latitude, "xpath=./venue/location/geo:point/geo:lat", { 'geo' => 'http://www.w3.org/2003/01/geo/wgs84_pos' }
-    longitude, "xpath=./venue/location/geo:point/geo:long", { 'geo' => 'http://www.w3.org/2003/01/geo/wgs84_pos' }
+    latitude, "xpath=./venue/location/geo:point/geo:lat", :text, { 'geo' => 'http://www.w3.org/2003/01/geo/wgs84_pos' }
+    longitude, "xpath=./venue/location/geo:point/geo:long", :text, { 'geo' => 'http://www.w3.org/2003/01/geo/wgs84_pos' }
   end
 end
 ```
