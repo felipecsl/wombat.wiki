@@ -95,6 +95,27 @@ puts GithubCrawler.new.crawl
 
 See the difference? The explore property takes the selector argument **and** a block. The block will be called once the property has been extracted from the page, with the exact text we got from there. Then, once inside the block, it is your chance to clean it up, transform, modify, whatever. The returned value from that block will be the final value for that property. In this case, the Github page gives us the string ``Explore GitHub`` for that selector, then we replace the word ``Explore`` with the word ``LOVE``, and get "LOVE GitHub".
 
+## HTML properties
+
+Sometimes you want to extract verbatim content from the page. In order to do that, you can specify additional parameters for your property. After the selector, the next parameter is the content format. The current supported options are ``:text`` (default) and ``:html``. If you specify ``:html`` format, the entire ``inner_html`` string will be returned for that selector. Again with our GithubCrawler:
+
+```ruby
+class GithubCrawler
+  include Wombat::Crawler
+  base_url "http://www.github.com"
+  list_page "/"
+
+  what_is "css=.column.secondary p", :html
+end
+
+puts GithubCrawler.new.crawl
+# outputs => 
+
+{
+  "what_is"=>"GitHub is the best way to collaborate with others.  Fork, send pull requests and manage all your <strong>public</strong> and <strong>private</strong> git repositories."
+}
+```
+
 # Additional resources
  * [API Documentation](http://rubydoc.info/gems/wombat/0.2.0/frames)
  * [Nokogiri documentation](https://github.com/tenderlove/nokogiri/wiki/)
