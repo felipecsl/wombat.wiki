@@ -29,4 +29,36 @@ puts GithubCrawler.new.crawl
 
 As you can see, **&lt;strong&gt;** elements are preserved in the resulting hash, since the property is marked as ``:html``
 
-## Lists properties (Not implemented yet)
+## Lists properties
+
+Works just like ``:text`` properties, but returns **all** the matching nodes from the document.
+
+```ruby
+
+#coding: utf-8
+require 'wombat'
+
+class RubyGemsCrawler
+  include Wombat::Crawler
+
+  base_url "http://www.rubygems.org"
+  list_page "/"
+
+  gems do |g|
+    g.new "css=#new_gems li", :list
+    g.most_downloaded "css=#most_downloaded li", :list
+    g.just_updated "css=#just_updated li", :list
+  end
+end
+
+p SampleCrawler.new.crawl
+# outputs =>
+
+{
+  "gems"=>{
+    "new"=>["hashbang (0.0.1.alpha)", "zunari (0.1.0)", "fuzzy-string (0.1.0)", "cul_image_props (0.1.0)", "pea (0.0.1)"], 
+    "most_downloaded"=>["mime-types-1.17.2 (3,866)", "json-1.6.5 (3,860)", "rake-0.9.2.2 (3,506)", "treetop-1.4.10 (3,484)",    "multi_json-1.0.4 (3,404)"], 
+    "just_updated"=>["wombat (0.2.4)", "tengine_job (0.6.10)", "omf_rc (5.4.1)", "rapnd (0.1.1)", "rspec-puppet (0.1.2)"]
+  }
+}
+```
