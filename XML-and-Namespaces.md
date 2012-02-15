@@ -1,4 +1,4 @@
-# Namespaces and XML
+# XML and Namespaces
 
 You can add namespaces to properties. They will be used to query the document along with the selector. This can be useful to parse XML files. Yes, wombat can also crawl XML files. Yay! The syntax is:
 
