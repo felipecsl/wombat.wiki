@@ -23,4 +23,4 @@ puts GithubCrawler.new.crawl
 }
 ```
 
-Remember that, by default, properties will return only the first element that matches the given selector. So, for the example above, even if there are several ``h3`` elements inside each ``li``, only the first matching element will be returned. If you want to retrieve all the matching elements, use the option ``:list`` instead of the default ``:text`` (**not implemented yet**).
+Remember that, by default, properties will return only the first element that matches the given selector. So, for the example above, even if there are several ``h3`` elements inside each ``li``, only the first matching element will be returned. If you want to retrieve all the matching elements, use the option ``:list`` instead of the default ``:text``.
