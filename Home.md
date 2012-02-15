@@ -38,6 +38,7 @@ By default, properties will return the **text** of the **first** matching elemen
 
 If you want to retrieve all the matching elements, use the option ``:list`` (not implemented yet, please see the List properties section below).
 
+## Sections
 ### [Properties](https://github.com/felipecsl/wombat/wiki/Properties)
 ### [XML and Namespaces](https://github.com/felipecsl/wombat/wiki/XML-and-Namespaces)
 ### [Nesting](https://github.com/felipecsl/wombat/wiki/Nesting)
