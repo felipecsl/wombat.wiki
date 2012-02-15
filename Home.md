@@ -43,3 +43,7 @@ If you want to retrieve all the matching elements, use the option ``:list`` (not
 ### [Nesting](https://github.com/felipecsl/wombat/wiki/Nesting)
 ### [Callbacks](https://github.com/felipecsl/wombat/wiki/Callbacks)
 ### [Iterators](https://github.com/felipecsl/wombat/wiki/Iterators)
+
+## Additional resources
+ * [API Documentation](http://rubydoc.info/gems/wombat/0.2.0/frames)
+ * [Nokogiri documentation](https://github.com/tenderlove/nokogiri/wiki/)
