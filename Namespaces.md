@@ -17,4 +17,4 @@ end
 ```
 
 Note that we used above the option ``format :xml``. This is another special property that tells the type of document we are supposed to parse. It defaults to ``:html``, so usually you won't need to specify this. If you want to parse a xml, you can say that by ``format :xml``. The only 2 formats supported so far are html and xml. 
-If you are going to specify a namespace, you have to also say the type of property you are requesting (``:text``, ``:html`` or ``:list``) as the second argument, before the namespace. The namespace must be a hash with keys being the namespace name, and values being the namespace url.
+If you are going to specify a namespace, you have to also say the type of property you are requesting (``:text``, ``:html`` or ``:list``) as the second argument, before the namespace and after the selector. The namespace must be a hash with keys being the namespace name, and values being the namespace url.
