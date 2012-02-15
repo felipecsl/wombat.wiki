@@ -36,7 +36,7 @@ This will request and parse the page according to the filters you specified and 
 By default, properties will return the **text** of the **first** matching element for the provided selector.
 **Again, very important: Each property will return only the first matching element for that selector.**
 
-If you want to retrieve all the matching elements, use the option ``:list`` (not implemented yet, please see the List properties section below).
+If you want to retrieve all the matching elements, use the option ``:list``.
 
 ## Sections
 ### [Properties](https://github.com/felipecsl/wombat/wiki/Properties)
