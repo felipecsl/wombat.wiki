@@ -46,5 +46,5 @@ If you want to retrieve all the matching elements, use the option ``:list``.
 ### [Iterators](https://github.com/felipecsl/wombat/wiki/Iterators)
 
 ## Additional resources
- * [API Documentation](http://rubydoc.info/gems/wombat/0.2.0/frames)
+ * [API Documentation](http://rubydoc.info/gems/wombat/0.2.5/frames)
  * [Nokogiri documentation](https://github.com/tenderlove/nokogiri/wiki/)
