@@ -19,8 +19,9 @@ end
 puts GithubCrawler.new.crawl
 # outputs => 
 
-{"iterator0"=>
-  [{
+{  
+   "iterator0"=> [
+   {
       "repo"=>"EightMedia / hammer.js",
       "description"=> "A javascript library for multi-touch gestures :// You can touch this"
    },
