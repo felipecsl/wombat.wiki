@@ -20,11 +20,12 @@ puts GithubCrawler.new.crawl
 # outputs => 
 
 {  
-   "iterator0"=> [
-   {
+  "iterator0"=> 
+  [
+    {
       "repo"=>"EightMedia / hammer.js",
       "description"=> "A javascript library for multi-touch gestures :// You can touch this"
-   },
+    },
     {
       "repo"=>"gummikana / email_mom.php",
       "description"=>"A small script that emails my mom when I'm abroad telling her that I'm alive."
