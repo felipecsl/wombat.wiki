@@ -6,7 +6,7 @@
 
 Wombat is a simple ruby DSL to crawl webpages on top of the cool [Mechanize](http://mechanize.rubyforge.org/) and [Nokogiri](http://nokogiri.org/) gems. It is aimed to be a more high level abstraction if you dont want to dig into the specifics of getting the page and parsing it into your own data structure, which can be a decent amount of work, depending on what you need.
 
-With Wombat, you can specify a class that includes the module ``Wombat::Crawler`` and tells which information to retrieve and where.
+With Wombat, you can simply call ``Wombat.crawl`` to get started. You can also specify a class that includes the module ``Wombat::Crawler`` and tells which information to retrieve and where.
 Basically you can name stuff however you want and specify how you want to find that information in the page. For example:
 
 ```ruby
@@ -20,6 +20,18 @@ class MyCrawler
   another_info "xpath=//my/xpath[@style='selector']"
 end
 ```
+
+```ruby
+Wombat.crawl do
+  base_url "http://domain_to_be_crawled.com"
+  list_page "/path-to/page-with/the-data"
+  
+  some_data "css=div.elemClass .anchor"
+  another_info "xpath=//my/xpath[@style='selector']"
+end
+```
+
+The both examples above are equivalent and provide the same results. You can either use the class based approach (1st one), or simply call ``Wombat.crawl`` (2nd approach). Behind the scenes, ``Wombat.crawl`` is just a shortcut so you don't need to create a class if it doesn't make sense for you.
 
 Let's see what is going on here. First you create your class and include the ``Wombat::Crawler`` module. Simple. Then, you start naming the **properties** you want to retrieve in a free format. The restrictions are the same as you would have to name a ruby method, because this is in fact a ruby method call :)
 
