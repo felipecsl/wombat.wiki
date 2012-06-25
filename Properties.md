@@ -66,4 +66,23 @@ p SampleCrawler.new.crawl
 ## Other properties
 
 
-Whenever wombat finds a property which selector does not match a string starting with ``xpath=`` or ``css=``, it is gonna ignore it and return itself in the resulting hash.
+Whenever wombat finds a property which selector does not match a string starting with ``xpath=`` or ``css=``, it is gonna ignore it and return itself as a string in the resulting hash.
+Eg.:
+
+```ruby
+result = Wombat.crawl do
+  base_url "http://www.rubygems.org"
+  list_page "/"
+
+  static_data 'This goes into the result
+  symbol_data :this_symbol
+end
+
+p result
+# outputs =>
+
+{
+  "static_data"=>"This goes into the result", 
+  "symbol_data"=>"this_symbol" 
+}
+```
