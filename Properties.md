@@ -74,7 +74,7 @@ result = Wombat.crawl do
   base_url "http://www.rubygems.org"
   list_page "/"
 
-  static_data 'This goes into the result
+  static_data "This goes into the result"
   symbol_data :this_symbol
 end
 
