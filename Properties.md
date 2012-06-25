@@ -8,7 +8,7 @@ This is the default type of property if you don't specify anything. It will sear
 
 ## HTML properties
 
-Sometimes you want to extract verbatim content from the page. In order to do that, you can specify additional parameters for your property. After the selector, the next parameter is the content format. The current supported options are ``:text`` (default) and ``:html``. If you specify ``:html`` format, the entire ``inner_html`` string will be returned for that selector. Again with our GithubCrawler:
+Sometimes you want to extract verbatim content from the page. In order to do that, you can specify additional parameters for your property. After the selector, the next parameter is the content format. If you specify ``:html`` format, the entire ``inner_html`` string will be returned for that selector. Again with our GithubCrawler:
 
 ```ruby
 class GithubCrawler
