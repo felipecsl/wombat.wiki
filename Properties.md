@@ -62,3 +62,8 @@ p SampleCrawler.new.crawl
   }
 }
 ```
+
+## Other properties
+
+
+Whenever wombat finds a property which selector does not match a string starting with ``xpath=`` or ``css=``, it is gonna ignore it and return itself in the resulting hash.
