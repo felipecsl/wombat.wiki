@@ -8,10 +8,10 @@ This is the default type of property if you don't specify anything. It will sear
 
 ## HTML properties
 
-Sometimes you want to extract verbatim content from the page. In order to do that, you can specify additional parameters for your property. After the selector, the next parameter is the content format. If you specify ``:html`` format, the entire ``inner_html`` string will be returned for that selector. Again with our GithubCrawler:
+Sometimes you want to extract verbatim content from the page. In order to do that, you can specify additional parameters for your property. After the selector, the next parameter is the content format. If you specify ``:html`` format, the entire ``inner_html`` string will be returned for that selector. Again with our ``GithubScraper``:
 
 ```ruby
-class GithubCrawler
+class GithubScraper
   include Wombat::Crawler
   base_url "http://www.github.com"
   list_page "/"
@@ -19,7 +19,7 @@ class GithubCrawler
   what_is "css=.column.secondary p", :html
 end
 
-puts GithubCrawler.new.crawl
+puts GithubScraper.new.crawl
 # outputs => 
 
 {
@@ -38,7 +38,7 @@ Works just like ``:text`` properties, but returns **all** the matching nodes fro
 #coding: utf-8
 require 'wombat'
 
-class RubyGemsCrawler
+class RubyGemsScraper
   include Wombat::Crawler
 
   base_url "http://www.rubygems.org"
@@ -51,7 +51,7 @@ class RubyGemsCrawler
   end
 end
 
-p SampleCrawler.new.crawl
+p RubyGemsScraper.new.crawl
 # outputs =>
 
 {
