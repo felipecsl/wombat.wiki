@@ -1,9 +1,9 @@
 # XML and Namespaces
 
-You can add namespaces to properties. They will be used to query the document along with the selector. This can be useful to parse XML files. Yes, wombat can also crawl XML files. Yay! The syntax is:
+You can add namespaces to properties. They will be used to query the document along with the selector. This can be useful to parse XML files. Yes, wombat can also scrape XML files. Yay! The syntax is:
 
 ```ruby
-class LastFmCrawler
+class LastFmScraper
   include Wombat::Crawler
   base_url "http://ws.audioscrobbler.com"
   list_page "/2.0/?method=geo.getevents&location=San%20Francisco&api_key=<YOUR_LASTFM_API_KEY>"
