@@ -3,7 +3,7 @@
 You can nest properties that look better together:
 
 ```ruby
-class GithubCrawler
+class GithubScraper
   include Wombat::Crawler
   base_url "http://www.github.com"
   list_page "/"
@@ -18,7 +18,7 @@ class GithubCrawler
   end
 end
 
-puts GithubCrawler.new.crawl
+puts GithubScraper.new.crawl
 # outputs => 
 
 {
@@ -32,12 +32,12 @@ puts GithubCrawler.new.crawl
 }
 ```
 
-In the ``GithubCrawler`` we grouped together all the selectors for benefits information using a block. The block should receive a parameter that can be used to specify all the properties in that group, through ``b.team_mgmt`` and ``b.code_review``, for example. The same rules from top level properties apply here.
+In the ``GithubScraper`` we grouped together all the selectors for benefits information using a block. The block should receive a parameter that can be used to specify all the properties in that group, through ``b.team_mgmt`` and ``b.code_review``, for example. The same rules from top level properties apply here.
 
 You can even nest several levels deep!
 
 ```ruby
-class GithubCrawler
+class GithubScraper
   include Wombat::Crawler
   base_url "http://www.github.com"
   list_page "/"
@@ -50,7 +50,7 @@ class GithubCrawler
   end
 end
 
-puts GithubCrawler.new.crawl
+puts GithubScraper.new.crawl
 # outputs => 
 
 {
