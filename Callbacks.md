@@ -1,9 +1,9 @@
 # Callbacks
 
-Unfortunately, real world web pages are not clean and lean asking to be crawled by a 6 year old kid. What we see instead is that we usually have to clean up and/or transform the data we retrieve before using it. This is where callbacks come for the rescue. Callbacks are specified using a block, similar to Nested properties. The key difference is that callbacks take the selector parameter as well, whereas nested properties take no arguments other than the block itself. Let's see the example below, again with our GitHub crawler:
+Unfortunately, real world web pages are not clean and lean asking to be scraped by a 6 year old kid. What we see instead is that we usually have to clean up and/or transform the data we retrieve before using it. This is where callbacks come for the rescue. Callbacks are specified using a block, similar to Nested properties. The key difference is that callbacks take the selector parameter as well, whereas nested properties take no arguments other than the block itself. Let's see the example below, again with our GitHub scraper:
 
 ```ruby
-class GithubCrawler
+class GithubScraper
   include Wombat::Crawler
   base_url "http://www.github.com"
   list_page "/"
@@ -13,7 +13,7 @@ class GithubCrawler
   end
 end
 
-puts GithubCrawler.new.crawl
+puts GithubScraper.new.crawl
 # outputs => 
 
 {
