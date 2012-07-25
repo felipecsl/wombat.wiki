@@ -1,3 +1,7 @@
+### version 1.0.0 (Not released yet)
+
+ * Added methods ``Wombat.scrape`` and ``Crawler#scrape`` that alias to their respective ``crawl`` method implementation.
+
 ### version 1.0.0
 
  * **Breaking change**: ``Metadata#format`` renamed to ``Metadata#document_format`` due to method name clash with [Kernel#format](http://www.ruby-doc.org/core-1.9.3/Kernel.html#method-i-format)
