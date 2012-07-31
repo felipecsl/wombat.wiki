@@ -5,7 +5,7 @@
  * DSL syntax simplified for nested properties. Now the nested block takes zero arguments;
  * DSL syntax changed for iterated properties. Iterators can now be named just like other properties and won't be automatically named as ``iterator#{i}`` anymore;
  * ``Crawler#list_page`` is now called ``Crawler#path``
- * Added follow property type.
+ * Added ``follow`` property type.
 
 ### version 1.0.0
 
