@@ -35,7 +35,7 @@ The both examples above are equivalent and provide the same results. You can eit
 
 Let's see what is going on here. First you create your class and include the ``Wombat::Crawler`` module. Simple. Then, you start naming the **properties** you want to retrieve in a free format. The restrictions are the same as you would have to name a ruby method, because this is in fact a ruby method call :)
 
-The lines that say ``base_url`` and ``list_page`` are reserved words to say where you want to get that information from. You should include only the scheme (http), host and port in the ``base_url`` field. In the ``list_page``, you include only the path portion of the url to be scraped, always starting with a forward slash.
+The lines that say ``base_url`` and ``path`` are reserved words to say where you want to get that information from. You should include only the scheme (http), host and port in the ``base_url`` field. In the ``path``, you include only the path portion of the url to be scraped, always starting with a forward slash.
 
 To run this scraper, just instantiate it and call the ``crawl`` method:
 
