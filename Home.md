@@ -60,3 +60,4 @@ If you want to retrieve all the matching elements, use the option ``:list``.
 ## Additional resources
  * [API Documentation](http://rubydoc.info/gems/wombat/0.2.5/frames)
  * [Nokogiri documentation](https://github.com/tenderlove/nokogiri/wiki/)
+ * [Examples](https://github.com/felipecsl/wombat/tree/master/examples)
