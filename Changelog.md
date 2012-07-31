@@ -1,11 +1,13 @@
 ### version 2.0.0 (current version)
 
- * Added methods ``Wombat.scrape`` and ``Crawler#scrape`` that alias to their respective ``crawl`` method implementation;
+This version contains some breaking changes (not backwards compatible), most notably to ``for_each`` that is now specified through the option ``:iterator`` and nested block parameters that are gone.
+
+ * Added syntatic sugar methods ``Wombat.scrape`` and ``Crawler#scrape`` that alias to their respective ``crawl`` method implementation;
  * Gem internals suffered big refactoring, removed code duplication;
- * DSL syntax simplified for nested properties. Now the nested block takes zero arguments;
- * DSL syntax changed for iterated properties. Iterators can now be named just like other properties and won't be automatically named as ``iterator#{i}`` anymore;
- * ``Crawler#list_page`` is now called ``Crawler#path``
- * Added ``follow`` property type.
+ * DSL syntax simplified for nested properties. Now the nested block takes **no arguments**;
+ * DSL syntax changed for iterated properties. Iterators can now be named just like other properties and won't be automatically named as ``iterator#{i}`` anymore. Specified through the ``:iterator`` option;
+ * ``Crawler#list_page`` is now called ``Crawler#path``;
+ * Added new ``:follow`` property type that crawls links in pages.
 
 ### version 1.0.0
 
