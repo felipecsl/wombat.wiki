@@ -56,6 +56,7 @@ If you want to retrieve all the matching elements, use the option ``:list``.
 ### [Nesting](https://github.com/felipecsl/wombat/wiki/Nesting)
 ### [Callbacks](https://github.com/felipecsl/wombat/wiki/Callbacks)
 ### [Iterators](https://github.com/felipecsl/wombat/wiki/Iterators)
+### [Following Links](https://github.com/felipecsl/wombat/wiki/Following-Links)
 
 ## Additional resources
  * [API Documentation](http://rubydoc.info/gems/wombat/0.2.5/frames)
