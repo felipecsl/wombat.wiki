@@ -1,4 +1,4 @@
-### version 2.0.0 (Not released yet)
+### version 2.0.0 (current version)
 
  * Added methods ``Wombat.scrape`` and ``Crawler#scrape`` that alias to their respective ``crawl`` method implementation;
  * Gem internals suffered big refactoring, removed code duplication;
