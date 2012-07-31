@@ -6,10 +6,10 @@ You can add namespaces to properties. They will be used to query the document al
 class LastFmScraper
   include Wombat::Crawler
   base_url "http://ws.audioscrobbler.com"
-  list_page "/2.0/?method=geo.getevents&location=San%20Francisco&api_key=<YOUR_LASTFM_API_KEY>"
+  path "/2.0/?method=geo.getevents&location=San%20Francisco&api_key=<YOUR_LASTFM_API_KEY>"
   document_format :xml
 
-  for_each 'xpath=//event' do
+  locations 'xpath=//event', :iterator do
     latitude, "xpath=./venue/location/geo:point/geo:lat", :text, { 'geo' => 'http://www.w3.org/2003/01/geo/wgs84_pos' }
     longitude, "xpath=./venue/location/geo:point/geo:long", :text, { 'geo' => 'http://www.w3.org/2003/01/geo/wgs84_pos' }
   end
