@@ -4,6 +4,7 @@
  * Gem internals suffered big refactoring, removed code duplication;
  * DSL syntax simplified for nested properties. Now the nested block takes zero arguments;
  * DSL syntax changed for iterated properties. They can now be named;
+ * ``Crawler#list_page`` is now called ``Crawler#path``
  * Added follow property type.
 
 ### version 1.0.0
