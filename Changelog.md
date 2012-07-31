@@ -3,6 +3,7 @@
  * Added methods ``Wombat.scrape`` and ``Crawler#scrape`` that alias to their respective ``crawl`` method implementation;
  * Gem internals suffered big refactoring, removed code duplication;
  * DSL syntax simplified for nested properties. Now the nested block takes zero arguments;
+ * DSL syntax changed for iterated properties. They can now be named;
  * Added follow property type.
 
 ### version 1.0.0
