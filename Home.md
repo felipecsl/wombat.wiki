@@ -14,7 +14,7 @@ class MyScraper
   include Wombat::Crawler
 
   base_url "http://domain_to_be_scraped.com"
-  list_page "/path-to/page-with/the-data"
+  path "/path-to/page-with/the-data"
   
   some_data "css=div.elemClass .anchor"
   another_info "xpath=//my/xpath[@style='selector']"
@@ -24,7 +24,7 @@ end
 ```ruby
 Wombat.crawl do
   base_url "http://domain_to_be_scraped.com"
-  list_page "/path-to/page-with/the-data"
+  path "/path-to/page-with/the-data"
   
   some_data "css=div.elemClass .anchor"
   another_info "xpath=//my/xpath[@style='selector']"
