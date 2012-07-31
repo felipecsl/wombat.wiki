@@ -6,16 +6,17 @@ Unfortunately, real world web pages are not clean and lean asking to be scraped 
 class GithubScraper
   include Wombat::Crawler
   base_url "http://www.github.com"
-  list_page "/"
+  path "/"
 
   explore "xpath=//ul/li[2]/a" do |e|
     e.gsub(/Explore/, "LOVE")
   end
 end
+```
 
-puts GithubScraper.new.crawl
-# outputs => 
+Outputs:
 
+```ruby
 {
   "explore"=>"LOVE GitHub"
 }
