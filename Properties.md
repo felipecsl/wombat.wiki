@@ -1,10 +1,14 @@
 # Properties
 
-In this documentation we refer to the word _property_ several time, so let's define it: For Wombat, properties are the pieces of information that you want to extract from the parsed document. In previous example, they were **some_data** and **another_info**. You can choose your own names for them, again, just respecting the convention rules (no spaces or special characters). Properties can be of 3 types: Text, HTML or Lists.
+In this documentation we refer to the word _property_ several time, so let's define it: For Wombat, properties are the pieces of information that you want to extract from the parsed document. In previous example, they were **some_data** and **another_info**. You can choose your own names for them, again, just respecting the convention rules (no spaces or special characters). Properties can be of a few different types: Text, HTML, List, Iterator or Follow. We'll get into the details of each one of them.
+
+***
 
 ## Text Properties
 
-This is the default type of property if you don't specify anything. It will search the document for the provided selector and return the text of the first matching element.
+This is the default type of property if you don't specify anything. It will search the document for the provided selector and return the text of the **first** matching element.
+
+***
 
 ## HTML properties
 
@@ -14,7 +18,7 @@ Sometimes you want to extract verbatim content from the page. In order to do tha
 class GithubScraper
   include Wombat::Crawler
   base_url "http://www.github.com"
-  list_page "/"
+  path "/"
 
   what_is "css=.column.secondary p", :html
 end
@@ -29,6 +33,8 @@ puts GithubScraper.new.crawl
 
 As you can see, **&lt;strong&gt;** elements are preserved in the resulting hash, since the property is marked as ``:html``
 
+***
+
 ## Lists properties
 
 Works just like ``:text`` properties, but returns **all** the matching nodes from the document.
@@ -42,7 +48,7 @@ class RubyGemsScraper
   include Wombat::Crawler
 
   base_url "http://www.rubygems.org"
-  list_page "/"
+  path "/"
 
   gems do |g|
     g.new "css=#new_gems li", :list
@@ -63,6 +69,8 @@ p RubyGemsScraper.new.crawl
 }
 ```
 
+***
+
 ## Other properties
 
 
@@ -72,7 +80,7 @@ Eg.:
 ```ruby
 result = Wombat.crawl do
   base_url "http://www.rubygems.org"
-  list_page "/"
+  path "/"
 
   static_data "This goes into the result"
   symbol_data :this_symbol
