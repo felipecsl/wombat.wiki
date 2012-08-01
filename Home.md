@@ -1,7 +1,8 @@
 # Wombat
 
 ![Wombat](http://www.kidcyber.com.au/IMAGES/wobatcomm-R.jpg)
-[What it is?](http://www.youtube.com/watch?v=hLL4ZrZeN3s)
+
+[What is it?](http://www.youtube.com/watch?v=hLL4ZrZeN3s)
 
 ## Getting Started
 
