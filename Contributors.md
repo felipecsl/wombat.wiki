@@ -1,3 +1,3 @@
- * Daniel Naves de Carvalho ([@danielnc](https://github.com/danielnc))
- * [@sigi](https://github.com/sigi)
+ * [Daniel Naves de Carvalho](https://github.com/danielnc)
+ * [sigi](https://github.com/sigi)
  * [Benjamin Kammerl](@itws)
