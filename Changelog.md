@@ -1,4 +1,9 @@
-### version 2.0.0 (current version)
+### version 2.0.1 (current version)
+
+ * Added proxy settings configuration (thanks to @itws)
+ * Fixed minor bug in HTML property locator
+
+### version 2.0.0
 
 This version contains some breaking changes (not backwards compatible), most notably to ``for_each`` that is now specified through the option ``:iterator`` and nested block parameters that are gone.
 
