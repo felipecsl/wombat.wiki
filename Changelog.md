@@ -1,4 +1,4 @@
-### version 2.0.1 (unreleased)
+### version 2.1.0 (unreleased)
 
  * [Added header properties](https://github.com/felipecsl/wombat/pull/11) (thanks to @kdridi)
  * [Fixed bug in selectors that used XPath functions like ``concat``](https://github.com/felipecsl/wombat/pull/10) (thanks to @viniciusdaniel)
