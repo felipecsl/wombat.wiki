@@ -1,4 +1,7 @@
-### Response headers
+Below you can find a few configuration sections that you can use with Wombat:
+
+## Capture response headers
+
 The response headers can be retrieved in the following manner:
 
 ```ruby
@@ -37,4 +40,19 @@ p HeadersScraper.new.crawl
     "content-encoding": "gzip"
   }
 }
+```
+
+## Proxy configuration
+
+```ruby
+require 'wombat'
+
+class HeadersScraper
+  include Wombat::Crawler
+
+  base_url "http://www.rubygems.org"
+  path "/"
+
+  set_proxy "proxy.example.com", 3128
+end
 ```
