@@ -1,6 +1,11 @@
+### version 2.0.1 (unreleased)
+
+ * [Added header properties](https://github.com/felipecsl/wombat/pull/11) (thanks to @kdridi)
+ * [Fixed bug in selectors that used XPath functions like ``concat``](https://github.com/felipecsl/wombat/pull/10) (thanks to @viniciusdaniel)
+
 ### version 2.0.1 (current version)
 
- * Added proxy settings configuration (thanks to @itws)
+ * Added proxy settings configuration (thanks to @phortx)
  * Fixed minor bug in HTML property locator
 
 ### version 2.0.0
