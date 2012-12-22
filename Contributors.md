@@ -2,3 +2,4 @@
  * [sigi](https://github.com/sigi)
  * [Benjamin Kammerl](https://github.com/itws)
  * [Karim Dridi](https://github.com/kdridi)
+ * [Oscar Rendon](https://github.com/orendon)
