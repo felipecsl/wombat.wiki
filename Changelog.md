@@ -1,5 +1,5 @@
 ### version 2.1.2 (current version)
- * Added support for hash based property selectors (eg.: ``css: 'header'`` instead of ``'css=.header'``
+ * Added support for hash based property selectors (eg.: ``css: 'header'`` instead of ``'css=.header'``)
 
 ### version 2.1.1
  * Updated gem dependencies
