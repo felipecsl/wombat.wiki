@@ -18,8 +18,8 @@ class MyScraper
   base_url "http://domain_to_be_scraped.com"
   path "/path-to/page-with/the-data"
   
-  some_data "css=div.elemClass .anchor"
-  another_info "xpath=//my/xpath[@style='selector']"
+  some_data css: "div.elemClass .anchor"
+  another_info xpath: "//my/xpath[@style='selector']"
 end
 ```
 
@@ -28,8 +28,8 @@ Wombat.crawl do
   base_url "http://domain_to_be_scraped.com"
   path "/path-to/page-with/the-data"
   
-  some_data "css=div.elemClass .anchor"
-  another_info "xpath=//my/xpath[@style='selector']"
+  some_data css: "cdiv.elemClass .anchor"
+  another_info xpath: "//my/xpath[@style='selector']"
 end
 ```
 
@@ -59,6 +59,7 @@ If you want to retrieve all the matching elements, use the option ``:list``.
 ### [Nesting](https://github.com/felipecsl/wombat/wiki/Nesting)
 ### [Callbacks](https://github.com/felipecsl/wombat/wiki/Callbacks)
 ### [Iterators](https://github.com/felipecsl/wombat/wiki/Iterators)
+### [Headers](https://github.com/felipecsl/wombat/wiki/Headers)
 ### [Following Links](https://github.com/felipecsl/wombat/wiki/Following-Links)
 
 ## Additional resources
