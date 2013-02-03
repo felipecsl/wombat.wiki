@@ -1,4 +1,7 @@
-### version 2.1.0 (current version)
+### version 2.1.1 (current version)
+ * Updated gem dependencies
+
+### version 2.1.0
 
  * [Added header properties](https://github.com/felipecsl/wombat/pull/11) (thanks to @kdridi)
  * [Fixed bug in selectors that used XPath functions like ``concat``](https://github.com/felipecsl/wombat/pull/10) (thanks to @viniciusdaniel)
