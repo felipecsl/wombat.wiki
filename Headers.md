@@ -1,4 +1,4 @@
-Response headers can be retrieved using the special property called ``headers``.
+Response headers can be retrieved using the property type ``headers``.
 
 Example:
 
