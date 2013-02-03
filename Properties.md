@@ -2,6 +2,8 @@
 
 In this documentation we refer to the word _property_ several time, so let's define it: For Wombat, properties are the pieces of information that you want to extract from the parsed document. In previous example, they were **some_data** and **another_info**. You can choose your own names for them, again, just respecting the convention rules (no spaces or special characters). Properties can be of a few different types: Text, HTML, List, Iterator or Follow. We'll get into the details of each one of them.
 
+**As of Wombat 2.1.2, properties also accept hashes for the selector. You can find an example in the project Readme.**
+
 ## Text Properties
 
 This is the default type of property if you don't specify anything. It will search the document for the provided selector and return the text of the **first** matching element.
