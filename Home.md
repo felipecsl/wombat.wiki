@@ -52,6 +52,20 @@ By default, properties will return the **text** of the **first** matching elemen
 
 If you want to retrieve all the matching elements, use the option ``:list``.
 
+As of version ``2.2``, you can also request a pre-fetched Mechanize page in the following format:
+
+```ruby
+Wombat.crawl do
+  m = Mechanize.new 
+  mp = m.get 'http://www.google.com'
+
+  page mp
+  # ...
+end
+```
+
+If you use the method above, it will take precedence over any ``base_url`` and ``path`` attributes if they are also specified in the crawler.
+
 ## Sections
 ### [Configuration](https://github.com/felipecsl/wombat/wiki/Configuration)
 ### [Properties](https://github.com/felipecsl/wombat/wiki/Properties)
