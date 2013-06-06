@@ -1,4 +1,7 @@
-### version 2.1.2 (current version)
+### version 2.2 (current version)
+ * Adds ability to crawl a prefetched Mechanize page (thanks to @dsjbirch)
+
+### version 2.1.2
  * Added support for hash based property selectors (eg.: ``css: 'header'`` instead of ``'css=.header'``)
 
 ### version 2.1.1
