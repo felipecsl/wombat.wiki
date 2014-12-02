@@ -1,4 +1,9 @@
-### version 2.2 (current version)
+### version 2.3.0
+ * Updates gem dependencies
+ * Adds content-type=text/html header to Mechanize if missing (https://github.com/felipecsl/wombat/pull/40)
+ * Retry page.click on relative links (https://github.com/felipecsl/wombat/pull/32)
+
+### version 2.2.1
  * Adds ability to crawl a prefetched Mechanize page (thanks to @dsjbirch)
 
 ### version 2.1.2
