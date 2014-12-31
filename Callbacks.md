@@ -1,6 +1,5 @@
-# Callbacks
 
-Unfortunately, real world web pages are not clean and lean asking to be scraped by a 6 year old kid. What we see instead is that we usually have to clean up and/or transform the data we retrieve before using it. This is where callbacks come for the rescue. Callbacks are specified using a block, similar to Nested properties. The key difference is that callbacks take the selector parameter as well, whereas nested properties take no arguments other than the block itself. Let's see the example below, again with our GitHub scraper:
+Unfortunately, real world web pages are not clean and lean and asking to be scraped by a 6-year-old. Instead, we usually have to clean up and/or transform the data we retrieve before using it. This is where callbacks come in. Callbacks are specified using a block, similar to Nested properties. The key difference is that callbacks take the selector parameter as well, whereas nested properties take no arguments other than the block itself. Let's see the example below, again with our GitHub scraper:
 
 ```ruby
 class GithubScraper
