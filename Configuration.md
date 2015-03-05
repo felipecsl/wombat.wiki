@@ -42,7 +42,7 @@ p HeadersScraper.new.crawl
 }
 ```
 
-## Proxy configuration
+## Global configuration
 
 ```ruby
 require 'wombat'
@@ -57,10 +57,12 @@ class HeadersScraper
 end
 ```
 
-You can also set the proxy globally with the utility method ``Wombat.configure``:
+You can also set the configuration globally with the utility method ``Wombat.configure``:
 
 ```ruby
 Wombat.configure do |config|
   config.set_proxy "10.0.0.1", 8080
+  config.user_agent "Wombat"
+  config.user_agent_alias "Mac Safari"
 end
 ```
