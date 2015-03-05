@@ -1,3 +1,8 @@
+### version 2.4.0
+
+ * Updates gem dependencies
+ * [Adds ``user_agent`` and ``user_agent_alias`` config options to ``Wombat.configure``](https://github.com/felipecsl/wombat/pull/45)
+
 ### version 2.3.0
  * Updates gem dependencies
  * [Adds content-type=text/html header to Mechanize if missing](https://github.com/felipecsl/wombat/pull/40)
