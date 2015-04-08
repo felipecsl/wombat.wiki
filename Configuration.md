@@ -62,7 +62,7 @@ You can also set the configuration globally with the utility method ``Wombat.con
 ```ruby
 Wombat.configure do |config|
   config.set_proxy "10.0.0.1", 8080
-  config.user_agent "Wombat"
-  config.user_agent_alias "Mac Safari"
+  config.set_user_agent "Wombat"
+  config.set_user_agent_alias "Mac Safari"
 end
 ```
