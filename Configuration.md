@@ -44,12 +44,11 @@ p HeadersScraper.new.crawl
 
 ## Global configuration
 
-```ruby
-require 'wombat'
-
 You can configure Wombat globally with the utility method `Wombat.configure`:
 
 ```ruby
+require 'wombat'
+
 Wombat.configure do |config|
   config.set_proxy "10.0.0.1", 8080
   config.set_user_agent "Wombat"
