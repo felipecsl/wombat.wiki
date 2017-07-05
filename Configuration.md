@@ -47,7 +47,7 @@ p HeadersScraper.new.crawl
 ```ruby
 require 'wombat'
 
-You can configure Wombat globally with the utility method ``Wombat.configure``:
+You can configure Wombat globally with the utility method `Wombat.configure`:
 
 ```ruby
 Wombat.configure do |config|
