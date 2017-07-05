@@ -47,17 +47,7 @@ p HeadersScraper.new.crawl
 ```ruby
 require 'wombat'
 
-class HeadersScraper
-  include Wombat::Crawler
-
-  base_url "http://www.rubygems.org"
-  path "/"
-
-  set_proxy "proxy.example.com", 3128
-end
-```
-
-You can also set the configuration globally with the utility method ``Wombat.configure``:
+You can configure Wombat globally with the utility method ``Wombat.configure``:
 
 ```ruby
 Wombat.configure do |config|
