@@ -78,5 +78,5 @@ If you use the method above, it will take precedence over any ``base_url`` and `
 
 ## Additional resources
  * [API Documentation](http://rubydoc.info/gems/wombat/0.2.5/frames)
- * [Nokogiri documentation](https://github.com/tenderlove/nokogiri/wiki/)
+ * [Nokogiri documentation](http://www.rubydoc.info/github/sparklemotion/nokogiri)
  * [Examples](https://github.com/felipecsl/wombat/tree/master/examples)
