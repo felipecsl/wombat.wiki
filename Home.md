@@ -33,7 +33,7 @@ Wombat.crawl do
 end
 ```
 
-The both examples above are equivalent and provide the same results. You can either use the class based approach (1st one), or simply call ``Wombat.crawl`` (2nd approach). Behind the scenes, ``Wombat.crawl`` is just a shortcut so you don't need to create a class if it doesn't make sense for you.
+The examples above are equivalent and provide the same results. You can either use the class based approach (1st one), or simply call ``Wombat.crawl`` (2nd approach). Behind the scenes, ``Wombat.crawl`` is just a shortcut so you don't need to create a class if it doesn't make sense for you.
 
 Let's see what is going on here. First you create your class and include the ``Wombat::Crawler`` module. Simple. Then, you start naming the **properties** you want to retrieve in a free format. The restrictions are the same as you would have to name a ruby method, because this is in fact a ruby method call :)
 
